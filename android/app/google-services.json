@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "239624688718",
+    "project_id": "examquizapp-94457",
+    "storage_bucket": "examquizapp-94457.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:239624688718:android:422de9ce6c3e425303df1f",
+        "android_client_info": {
+          "package_name": "com.examquizapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "239624688718-50lm5jdaaikatfeoc5aphf092dnv5ls7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.examquizapp",
+            "certificate_hash": "57e33df227979c75b588620ed6c6021514361d6c"
+          }
+        },
+        {
+          "client_id": "239624688718-g2hipiheirb7d4fnmu3hbj0hjk12kgc8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnAYS6LNU7i-p0WYL3KjnN82Q4PY7V4Hc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "239624688718-g2hipiheirb7d4fnmu3hbj0hjk12kgc8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
